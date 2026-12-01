@@ -60,7 +60,6 @@ body {
   font-family: var(--serif);
   font-size: 17px;
   line-height: 1.9;
-  -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 

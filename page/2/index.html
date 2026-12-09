@@ -30,7 +30,7 @@
 
   <link rel="icon" href="/img/seal.svg" type="image/svg+xml">
 <meta name="generator" content="Hexo 7.3.0"></head>
-<body>
+<body class="is-home">
 
 <div class="site-bg" aria-hidden="true"
   style="background-image:url(/img/ppp-bg.jpg);
@@ -62,21 +62,65 @@
         <a href="/categories">分类</a>
         <a href="/shuoshuo">说说</a>
       </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="切换夜间模式" title="切换夜间模式">
-        <span class="theme-icon" aria-hidden="true">☾</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换夜间模式" title="切换夜间模式">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
       </button>
     </div>
   </div>
+  
 </header>
 
 <main id="main-content" class="container">
   <section class="hero home-hero">
     <div class="hero-copy">
-    <p class="hero-eyebrow">山水之间 · 文字为伴</p>
-    <h1 class="hero-title">RedKold的小站</h1>
-    <p class="hero-subtitle">勇敢、智慧、真诚</p>
-    <p class="hero-description">记下所学，也收藏日常的微光。</p>
-    <a class="hero-read" href="#latest">翻开近作 <span aria-hidden="true">↓</span></a>
+      <p class="hero-eyebrow">山水之间 · 文字为伴</p>
+      <h1 class="hero-title">RedKold的小站</h1>
+      <p class="hero-subtitle">勇敢、智慧、真诚</p>
+      <p class="hero-description">记下所学，也收藏日常的微光。</p>
+      <div class="hero-actions">
+        <a class="hero-read" href="#latest"><span>翻开近作</span><span class="hero-read-arrow" aria-hidden="true">↓</span></a>
+        <a class="hero-ghost" href="/shuoshuo">碎碎念 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-author">
+        
+          <div class="hero-avatar">
+            <img src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold">
+          </div>
+        
+        <div class="hero-author-info">
+          <span class="hero-author-name">RedKold</span>
+          <span class="hero-author-stats">21 篇记录 · 3 个标签</span>
+        </div>
+        
+          <div class="hero-social">
+            
+              <a class="social-icon" href="https://github.com/redkold" title="GitHub" target="_blank" rel="noopener" aria-label="GitHub">
+                
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                
+              </a>
+            
+              <a class="social-icon" href="mailto:redkold233@gmail.com" title="Email" target="_blank" rel="noopener" aria-label="Email">
+                
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                
+              </a>
+            
+              <a class="social-icon" href="https://space.bilibili.com/23341766" title="Bilibili" target="_blank" rel="noopener" aria-label="Bilibili">
+                
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347V9.987c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.854l-1.141-1.098c-.243-.25-.365-.548-.365-.895 0-.348.122-.646.365-.895.243-.248.541-.372.894-.372.354 0 .652.124.895.372L8.9 3.02h6.2l1.303-1.303c.243-.248.536-.372.877-.372.341 0 .629.124.862.372.249.249.373.547.373.895 0 .347-.124.645-.373.895L17.813 4.653zm-11.113 3.24c-.307 0-.572.105-.797.316-.224.211-.336.48-.336.807 0 .327.112.596.336.807.225.211.49.316.797.316.308 0 .57-.105.794-.316.224-.211.336-.48.336-.807 0-.327-.112-.596-.336-.807a1.07 1.07 0 0 0-.794-.316zm10.6 0c-.308 0-.573.105-.797.316-.224.211-.336.48-.336.807 0 .327.112.596.336.807.224.211.489.316.797.316.306 0 .569-.105.793-.316.225-.211.337-.48.337-.807 0-.327-.112-.596-.337-.807a1.07 1.07 0 0 0-.793-.316zM4.987 9.99v5.654c0 .868.294 1.605.882 2.211.588.607 1.296.91 2.125.91h8.012c.83 0 1.537-.303 2.125-.91.588-.606.882-1.343.882-2.211V9.99c0-.87-.294-1.606-.882-2.213a2.86 2.86 0 0 0-2.125-.909H7.994c-.829 0-1.537.303-2.125.91-.588.606-.882 1.343-.882 2.212z"/></svg>
+                
+              </a>
+            
+          </div>
+        
+      </div>
     </div>
     
     <figure class="hero-band">
@@ -84,51 +128,25 @@
       <figcaption><span class="band-star" aria-hidden="true">✧</span><span>Poppin’Party<small>星の鼓動 · 心之所向</small></span></figcaption>
     </figure>
     
-    <div class="hero-author">
-    
-      <div class="hero-avatar">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold">
-      </div>
-    
-
-    
-      <div class="hero-social">
-        
-          <a class="social-icon" href="https://github.com/redkold" title="GitHub" target="_blank" rel="noopener" aria-label="GitHub">
-            
-              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-            
-          </a>
-        
-          <a class="social-icon" href="mailto:redkold233@gmail.com" title="Email" target="_blank" rel="noopener" aria-label="Email">
-            
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            
-          </a>
-        
-          <a class="social-icon" href="https://space.bilibili.com/23341766" title="Bilibili" target="_blank" rel="noopener" aria-label="Bilibili">
-            
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347V9.987c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.854l-1.141-1.098c-.243-.25-.365-.548-.365-.895 0-.348.122-.646.365-.895.243-.248.541-.372.894-.372.354 0 .652.124.895.372L8.9 3.02h6.2l1.303-1.303c.243-.248.536-.372.877-.372.341 0 .629.124.862.372.249.249.373.547.373.895 0 .347-.124.645-.373.895L17.813 4.653zm-11.113 3.24c-.307 0-.572.105-.797.316-.224.211-.336.48-.336.807 0 .327.112.596.336.807.225.211.49.316.797.316.308 0 .57-.105.794-.316.224-.211.336-.48.336-.807 0-.327-.112-.596-.336-.807a1.07 1.07 0 0 0-.794-.316zm10.6 0c-.308 0-.573.105-.797.316-.224.211-.336.48-.336.807 0 .327.112.596.336.807.224.211.489.316.797.316.306 0 .569-.105.793-.316.225-.211.337-.48.337-.807 0-.327-.112-.596-.337-.807a1.07 1.07 0 0 0-.793-.316zM4.987 9.99v5.654c0 .868.294 1.605.882 2.211.588.607 1.296.91 2.125.91h8.012c.83 0 1.537-.303 2.125-.91.588-.606.882-1.343.882-2.211V9.99c0-.87-.294-1.606-.882-2.213a2.86 2.86 0 0 0-2.125-.909H7.994c-.829 0-1.537.303-2.125.91-.588.606-.882 1.343-.882 2.212z"/></svg>
-            
-          </a>
-        
-      </div>
-    
-    </div>
   </section>
 
   <section class="post-list" id="latest" aria-label="最新文章">
     <div class="section-heading"><div><span class="section-kicker">JOURNAL</span><h2>纸上片刻</h2></div><a href="/archives">全部文章 <span aria-hidden="true">↗</span></a></div>
     
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/11/06/ics-pa2/" aria-label="ICS-PA日记-PA2 封面">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_9402.WEBP" alt="ICS-PA日记-PA2 封面" loading="lazy">
+        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_9402.WEBP" alt="ICS-PA日记-PA2 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-11-06">2025年11月06日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-11-06">2025年11月06日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 45 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -140,29 +158,22 @@
     <h2 class="card-title"><a href="/2025/11/06/ics-pa2/">ICS-PA日记-PA2</a></h2>
     
     
-      <p class="card-excerpt">概况
-本实验通过了所有 OJ 样例，实现了所有必做功能。
-必答题备忘链接：
-程序是个状态机-理解YEMU的执行过程
-整理一条指令在 NEMU 中的执行过程
-程序如何运行-理解打字小游戏如何运行
-编译与链接 1
-编译与链接 2
-了解 Makefile
-不停计算的机器
-理解 YEMU 如何执行程序
-理解 YEMU 如何执行程序
-YEMU 可以看成是一个简化版的 ……</p>
+      <p class="card-excerpt">概况 本实验通过了所有 OJ 样例，实现了所有必做功能。 必答题备忘链接： 程序是个状态机-理解YEMU的执行过程 整理一条指令在 NEMU 中的执行过程 程序如何运行-理解打字小游戏如何运行 编译与链接 1 编译与链接 2 了解 Makefile 不停计算的机器 理解 YEMU 如何执行程序 理解 YEMU 如何执行程序 YEMU 可以看成是一个简化版的 ……</p>
     
     <a class="card-more" href="/2025/11/06/ics-pa2/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card">
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-10-10">2025年10月10日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-10-10">2025年10月10日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 10 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -174,28 +185,22 @@ YEMU 可以看成是一个简化版的 ……</p>
     <h2 class="card-title"><a href="/2025/10/10/FBDP-lab1/">金融大数据处理技术(FBDP) lab1 日志</a></h2>
     
     
-      <p class="card-excerpt">实验概况
-本实验是南京大学计算机金融实验班 2023 级，金融大数据处理技术 (FBDP) 的 Hadoop 实验 1，主要是熟悉环境配置。
-
-设备：Macbook Pro M4, ram: 24g
-docker + ubuntu 22.04
-hadoop-3.4.2-aarch64
-
-任务 1
-环境准备
-我们先用 docker 部署一个单机伪分布模式。
-
-……</p>
+      <p class="card-excerpt">实验概况 本实验是南京大学计算机金融实验班 2023 级，金融大数据处理技术 (FBDP) 的 Hadoop 实验 1，主要是熟悉环境配置。 设备：Macbook Pro M4, ram: 24g docker + ubuntu 22.04 hadoop-3.4.2-aarch64 任务 1 环境准备 我们先用 docker 部署一个单机伪分布模式。 在终端……</p>
     
     <a class="card-more" href="/2025/10/10/FBDP-lab1/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card">
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-09-14">2025年09月14日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-09-14">2025年09月14日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 7 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -207,29 +212,26 @@ hadoop-3.4.2-aarch64
     <h2 class="card-title"><a href="/2025/09/14/pa1/">ICS PA1 report</a></h2>
     
     
-      <p class="card-excerpt">前言
-这是 ICS PA 要求提交的实验报告。一份更具有生活化气息的通关日记待我总结一下通关全流程，修一点 bug 再来更新～
-实验进度
-我完成了 PA 1 的所有内容，通过了所有测试样例，并为了调试方便，加入了逻辑与或非等运算符。
-一些问题和思考
-为什么 printf() 的输出要换行
-
-事实上我经常忘记加换行，但我发现这样就会出现
-&amp;lt;some wo……</p>
+      <p class="card-excerpt">前言 这是 ICS PA 要求提交的实验报告。一份更具有生活化气息的通关日记待我总结一下通关全流程，修一点 bug 再来更新～ 实验进度 我完成了 PA 1 的所有内容，通过了所有测试样例，并为了调试方便，加入了逻辑与或非等运算符。 一些问题和思考 为什么 printf() 的输出要换行 事实上我经常忘记加换行，但我发现这样就会出现 &amp;lt;some wor……</p>
     
     <a class="card-more" href="/2025/09/14/pa1/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/09/11/jp-zzm/" aria-label="日区旅游攻略(转载) 封面">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_1934.jpeg" alt="日区旅游攻略(转载) 封面" loading="lazy">
+        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_1934.jpeg" alt="日区旅游攻略(转载) 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-09-11">2025年09月11日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-09-11">2025年09月11日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 6 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -241,28 +243,26 @@ hadoop-3.4.2-aarch64
     <h2 class="card-title"><a href="/2025/09/11/jp-zzm/">日区旅游攻略(转载)</a></h2>
     
     
-      <p class="card-excerpt">
-前面的话
-Kold：这是我的朋友zzm去日本游玩后写的攻略，得知我也想去日本看BanG Dream十周年后，特授权给我发布博客上，更方便阅读。
-原作者主页：戳我
-机票篇
-购买时间
-淡季机票提前一个月到到一个半月购买为佳，提前一个月以上可能价格不会是最佳并且航司选择也不怎么丰富
-旺季（樱花季/枫叶季/国内假期） 购买机票提前越早越好，但不建议国内假期出行（十……</p>
+      <p class="card-excerpt">前面的话 Kold：这是我的朋友zzm去日本游玩后写的攻略，得知我也想去日本看BanG Dream十周年后，特授权给我发布博客上，更方便阅读。 原作者主页：戳我 机票篇 购买时间 淡季机票提前一个月到到一个半月购买为佳，提前一个月以上可能价格不会是最佳并且航司选择也不怎么丰富 旺季（樱花季/枫叶季/国内假期） 购买机票提前越早越好，但不建议国内假期出行（十一……</p>
     
     <a class="card-more" href="/2025/09/11/jp-zzm/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/08/29/ICS-dairy/" aria-label="ICS-PA日记-PA0 封面">
-        <img src="https://www.manongbook.com/d/file/other/4d618006a4f9bf0b13c8a84c0de380f40.jpg" alt="ICS-PA日记-PA0 封面" loading="lazy">
+        <img src="https://www.manongbook.com/d/file/other/4d618006a4f9bf0b13c8a84c0de380f40.jpg" alt="ICS-PA日记-PA0 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-08-29">2025年08月29日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-08-29">2025年08月29日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 5 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -274,24 +274,26 @@ Kold：这是我的朋友zzm去日本游玩后写的攻略，得知我也想去�
     <h2 class="card-title"><a href="/2025/08/29/ICS-dairy/">ICS-PA日记-PA0</a></h2>
     
     
-      <p class="card-excerpt">这学期选了大名鼎鼎的 ICS，在刘杰老师班做 RISC-V 的 PA 实验。写一篇博客，来记录踩过的坑和心路历程。
-PA 实验手册可参考：PA 实验手册
-PA 0 主要是环境的安装和配置，我采取的方案是 MacOS 用 Windows App 连接阿里云服务器 (Ub
-untu 22.04) 做实验。本来以为在计算机网络课上完之后，对配置远程连接已经不在话下……</p>
+      <p class="card-excerpt">这学期选了大名鼎鼎的 ICS，在刘杰老师班做 RISC-V 的 PA 实验。写一篇博客，来记录踩过的坑和心路历程。 PA 实验手册可参考：PA 实验手册 PA 0 主要是环境的安装和配置，我采取的方案是 MacOS 用 Windows App 连接阿里云服务器 (Ub untu 22.04) 做实验。本来以为在计算机网络课上完之后，对配置远程连接已经不在话下……</p>
     
     <a class="card-more" href="/2025/08/29/ICS-dairy/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/08/26/ppp823/" aria-label="现地记录: 8.23 Poppin&#39; Party 封面">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/1fcd9bb0150b30c70ba8c2cd9021d6f8_0.png" alt="现地记录: 8.23 Poppin&#39; Party 封面" loading="lazy">
+        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/1fcd9bb0150b30c70ba8c2cd9021d6f8_0.png" alt="现地记录: 8.23 Poppin&#39; Party 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-08-26">2025年08月26日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-08-26">2025年08月26日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 3 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -303,46 +305,47 @@ untu 22.04) 做实验。本来以为在计算机网络课上完之后，对配�
     <h2 class="card-title"><a href="/2025/08/26/ppp823/">现地记录: 8.23 Poppin&#39; Party</a></h2>
     
     
-      <p class="card-excerpt">我一直认为一场 live 的心动体验从官宣资讯的时候就开始了，未来的心动被预支一部分到此时此刻，开始准备无料，约小团体，紧锣密鼓的准备抢票。这种预支投资的收益率有多高呢？
-譬如心灰意冷却峰回路转得回流票，心灵的震颤，手机都拿不稳；
-制作无料得到夸奖并收获大家的礼物，随手放在某角落的无料居然能被拾起并看到小红书返图。
-
-诸如此类，都会使我幸福很久很久。
-感受人……</p>
+      <p class="card-excerpt">我一直认为一场 live 的心动体验从官宣资讯的时候就开始了，未来的心动被预支一部分到此时此刻，开始准备无料，约小团体，紧锣密鼓的准备抢票。这种预支投资的收益率有多高呢？ 譬如心灰意冷却峰回路转得回流票，心灵的震颤，手机都拿不稳； 制作无料得到夸奖并收获大家的礼物，随手放在某角落的无料居然能被拾起并看到小红书返图。 诸如此类，都会使我幸福很久很久。 感受人与……</p>
     
     <a class="card-more" href="/2025/08/26/ppp823/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card">
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-08-04">2025年08月04日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-08-04">2025年08月04日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 1 分钟</span>
+      </div>
       
     </header>
     <h2 class="card-title"><a href="/2025/08/04/%E4%BB%8EWord%E9%80%9A%E9%85%8D%E7%AC%A6%E5%88%B0%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F/">从Word通配符到正则表达式</a></h2>
     
     
-      <p class="card-excerpt">Word 通配符
-关于 Word 通配符，可以阅读这一篇文章
-知乎文章-Word中查找和替换通配符用法介绍(完全版)
-对于我，我是在南京证券实习过程中，用 Dify制作大模型的知识库时候，需要对 Word 格式的券商知识文件进行分块处理，希望快速查找类似于 一、 二、 这样的文本，然后替换加上分块标识符号，比如 ##
-人工查找对于大文章来说比较麻烦，对于 W……</p>
+      <p class="card-excerpt">Word 通配符 关于 Word 通配符，可以阅读这一篇文章 知乎文章-Word中查找和替换通配符用法介绍(完全版) 对于我，我是在南京证券实习过程中，用 Dify制作大模型的知识库时候，需要对 Word 格式的券商知识文件进行分块处理，希望快速查找类似于 一、 二、 这样的文本，然后替换加上分块标识符号，比如 ## 人工查找对于大文章来说比较麻烦，对于 W……</p>
     
     <a class="card-more" href="/2025/08/04/%E4%BB%8EWord%E9%80%9A%E9%85%8D%E7%AC%A6%E5%88%B0%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/07/29/algorithm-blog/" aria-label="算法成长日记 封面">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_6759.jpeg" alt="算法成长日记 封面" loading="lazy">
+        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/IMG_6759.jpeg" alt="算法成长日记 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-07-29">2025年07月29日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-07-29">2025年07月29日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 51 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -354,34 +357,26 @@ untu 22.04) 做实验。本来以为在计算机网络课上完之后，对配�
     <h2 class="card-title"><a href="/2025/07/29/algorithm-blog/">算法成长日记</a></h2>
     
     
-      <p class="card-excerpt">前面的话
-到大三了才深刻意识到自己算法基础的薄弱，趁暑期有时间应该多做一些算法题。
-写一个 c++小算法还不如大一的自己了。所以在这里分享一些。
-更新
-更新了分类栏目。
-争取每工作日做一道题。
-POPIAPA，PIPOPA,  POPIPAPAPIPOPA!
-
-其他小知识
-树状数组
-树状数组-利用 lowbit 的特殊数组数据结构，有奇效
-
-
-前置知识 lo……</p>
+      <p class="card-excerpt">前面的话 到大三了才深刻意识到自己算法基础的薄弱，趁暑期有时间应该多做一些算法题。 写一个 c++小算法还不如大一的自己了。所以在这里分享一些。 更新 更新了分类栏目。 争取每工作日做一道题。 POPIAPA，PIPOPA, POPIPAPAPIPOPA! 其他小知识 树状数组 树状数组-利用 lowbit 的特殊数组数据结构，有奇效 前置知识 lowbit……</p>
     
     <a class="card-more" href="/2025/07/29/algorithm-blog/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/07/24/oddtaxi/" aria-label="oddtaxi 封面">
-        <img src="https://www.nme.com/wp-content/uploads/2022/01/odd-taxi-film-trailer.jpg" alt="oddtaxi 封面" loading="lazy">
+        <img src="https://www.nme.com/wp-content/uploads/2022/01/odd-taxi-film-trailer.jpg" alt="oddtaxi 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-07-24">2025年07月24日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-07-24">2025年07月24日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 1 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -393,24 +388,26 @@ POPIAPA，PIPOPA,  POPIPAPAPIPOPA!
     <h2 class="card-title"><a href="/2025/07/24/oddtaxi/">oddtaxi</a></h2>
     
     
-      <p class="card-excerpt">2025-2-1 看完了 Odd Taxi
-这部动画，在我心目中完美呈现了动画的独特魅力。
-我们为什么喜欢动画？为什么在迪士尼皮克斯能用最先进的技术摹仿瑰丽的现实世界的同时，我们仍然沉醉于 2 D 的手绘世界？因为留白与不完美，没有按照物理方程经过 01 计算得到的模拟之中，藏着无限的可能和想象。这部动画就是如此。
-Odd Taxi 多方势力的角逐交织极为精……</p>
+      <p class="card-excerpt">2025-2-1 看完了 Odd Taxi 这部动画，在我心目中完美呈现了动画的独特魅力。 我们为什么喜欢动画？为什么在迪士尼皮克斯能用最先进的技术摹仿瑰丽的现实世界的同时，我们仍然沉醉于 2 D 的手绘世界？因为留白与不完美，没有按照物理方程经过 01 计算得到的模拟之中，藏着无限的可能和想象。这部动画就是如此。 Odd Taxi 多方势力的角逐交织极为精……</p>
     
     <a class="card-more" href="/2025/07/24/oddtaxi/">阅读全文 <span aria-hidden="true">→</span></a>
     </div>
   </article>
 
+  
   <article class="card has-cover">
     
       <a class="card-cover" href="/2025/07/22/%E8%88%9E%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88/" aria-label="舞台意味着什么 封面">
-        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/%E5%B0%91%E5%A5%B3%E6%AD%8C%E5%89%A7.JPG" alt="舞台意味着什么 封面" loading="lazy">
+        <img src="https://kold.oss-cn-shanghai.aliyuncs.com/%E5%B0%91%E5%A5%B3%E6%AD%8C%E5%89%A7.JPG" alt="舞台意味着什么 封面" loading="lazy" decoding="async">
       </a>
     
     <div class="card-body">
     <header class="card-header">
-      <time class="card-date" datetime="2025-07-22">2025年07月22日</time>
+      <div class="card-meta">
+        <time class="card-date" datetime="2025-07-22">2025年07月22日</time>
+        <span class="card-meta-dot" aria-hidden="true">·</span>
+        <span class="card-reading">约 7 分钟</span>
+      </div>
       
         <span class="card-tags">
           
@@ -447,6 +444,13 @@ Odd Taxi 多方势力的角逐交织极为精……</p>
 </main>
 <footer class="site-footer">
   <div class="container">
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页</a>
+      <a href="/archives">归档</a>
+      <a href="/tags">标签</a>
+      <a href="/categories">分类</a>
+      <a href="/shuoshuo">说说</a>
+    </nav>
     <p class="footer-line">
       <span class="seal-mark small" aria-hidden="true">K</span>
       <span>© 2025–2026 RedKold</span>
@@ -458,7 +462,15 @@ Odd Taxi 多方势力的角逐交织极为精……</p>
     <p class="footer-extra">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> · Theme Ink</p>
   </div>
 </footer>
-<button id="back-top" class="back-top" aria-label="回到顶部">↑</button>
+<button id="back-top" class="back-top" type="button" aria-label="回到顶部">
+  <svg class="back-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+    <circle class="back-top-track" cx="22" cy="22" r="20"/>
+    <circle class="back-top-progress" id="back-top-progress" cx="22" cy="22" r="20"/>
+  </svg>
+  <svg class="back-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
 
 <script src="/js/main.js"></script>
 

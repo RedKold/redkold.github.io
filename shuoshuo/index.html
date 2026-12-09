@@ -31,7 +31,7 @@
 
   <link rel="icon" href="/img/seal.svg" type="image/svg+xml">
 <meta name="generator" content="Hexo 7.3.0"></head>
-<body>
+<body class="is-page">
 
 <div class="site-bg" aria-hidden="true"
   style="background-image:url(/img/ppp-bg.jpg);
@@ -63,15 +63,23 @@
         <a href="/categories">分类</a>
         <a href="/shuoshuo">说说</a>
       </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="切换夜间模式" title="切换夜间模式">
-        <span class="theme-icon" aria-hidden="true">☾</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换夜间模式" title="切换夜间模式">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
       </button>
     </div>
   </div>
+  
 </header>
 
 <main id="main-content" class="container">
   <section class="hero hero-small">
+    <p class="section-kicker">MOMENTS</p>
     <h1 class="hero-title">说说</h1>
     <p class="hero-subtitle">这是一个BanG Dreamer，不自量力的mader的个人垃圾场，偶尔有好东西。</p>
   </section>
@@ -82,25 +90,49 @@
     
     
       <article class="shuoshuo-item">
-        <time class="shuoshuo-date">2026年09月04日 01:48</time>
+        <header class="shuoshuo-head">
+          
+            <img class="shuoshuo-avatar" src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold" loading="lazy">
+          
+          <span class="shuoshuo-author">RedKold</span>
+          <time class="shuoshuo-date">2026年09月04日 01:48</time>
+        </header>
         <div class="shuoshuo-content typography"><p>明天就要报到 NJUCS 预推免了，虽然是本校，但作为计金班的还是有点近乡情更怯了，祝我拿下 offer！</p>
 </div>
       </article>
     
       <article class="shuoshuo-item">
-        <time class="shuoshuo-date">2025年08月19日 23:22</time>
+        <header class="shuoshuo-head">
+          
+            <img class="shuoshuo-avatar" src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold" loading="lazy">
+          
+          <span class="shuoshuo-author">RedKold</span>
+          <time class="shuoshuo-date">2025年08月19日 23:22</time>
+        </header>
         <div class="shuoshuo-content typography"><p>马上就可以去上海看Poppin’ Party了</p>
 </div>
       </article>
     
       <article class="shuoshuo-item">
-        <time class="shuoshuo-date">2025年08月06日 18:53</time>
+        <header class="shuoshuo-head">
+          
+            <img class="shuoshuo-avatar" src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold" loading="lazy">
+          
+          <span class="shuoshuo-author">RedKold</span>
+          <time class="shuoshuo-date">2025年08月06日 18:53</time>
+        </header>
         <div class="shuoshuo-content typography"><p>日常是连续发生的奇迹，只能这么相信着慰藉周期性和解不能的自己。</p>
 </div>
       </article>
     
       <article class="shuoshuo-item">
-        <time class="shuoshuo-date">2025年08月04日 17:57</time>
+        <header class="shuoshuo-head">
+          
+            <img class="shuoshuo-avatar" src="https://kold.oss-cn-shanghai.aliyuncs.com/toyama-kasumi.png" alt="RedKold" loading="lazy">
+          
+          <span class="shuoshuo-author">RedKold</span>
+          <time class="shuoshuo-date">2025年08月04日 17:57</time>
+        </header>
         <div class="shuoshuo-content typography"><p>求你了Poppin’ Party给我一张票吧TAT</p>
 </div>
       </article>
@@ -109,6 +141,13 @@
 </main>
 <footer class="site-footer">
   <div class="container">
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页</a>
+      <a href="/archives">归档</a>
+      <a href="/tags">标签</a>
+      <a href="/categories">分类</a>
+      <a href="/shuoshuo">说说</a>
+    </nav>
     <p class="footer-line">
       <span class="seal-mark small" aria-hidden="true">K</span>
       <span>© 2025–2026 RedKold</span>
@@ -120,7 +159,15 @@
     <p class="footer-extra">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> · Theme Ink</p>
   </div>
 </footer>
-<button id="back-top" class="back-top" aria-label="回到顶部">↑</button>
+<button id="back-top" class="back-top" type="button" aria-label="回到顶部">
+  <svg class="back-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+    <circle class="back-top-track" cx="22" cy="22" r="20"/>
+    <circle class="back-top-progress" id="back-top-progress" cx="22" cy="22" r="20"/>
+  </svg>
+  <svg class="back-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
 
 <script src="/js/main.js"></script>
 

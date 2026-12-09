@@ -6,8 +6,6 @@
   function currentTheme() { return root.getAttribute('data-theme') || 'light'; }
 
   function setToggleIcon(theme) {
-    var icon = document.querySelector('#theme-toggle .theme-icon');
-    if (icon) icon.textContent = theme === 'dark' ? '☀' : '☾';
     var toggle = document.getElementById('theme-toggle');
     if (toggle) {
       var label = theme === 'dark' ? '切换日间模式' : '切换夜间模式';
@@ -117,13 +115,42 @@
     tocBox.style.display = 'none';
   }
 
-  // 回到顶部
-  var btn = document.getElementById('back-top');
-  if (btn) {
-    window.addEventListener('scroll', function () {
-      btn.classList.toggle('show', window.scrollY > 400);
-    }, { passive: true });
-    btn.addEventListener('click', function () {
+  // 滚动进度、顶部阴影、目录阅读百分比 & 回到顶部进度环
+  var header = document.querySelector('.site-header');
+  var progressBar = document.getElementById('reading-progress');
+  var tocProgress = document.getElementById('toc-progress');
+  var backTopBtn = document.getElementById('back-top');
+  var backTopRing = document.getElementById('back-top-progress');
+  var ringCircumference = 125.66;
+  var scrollTicking = false;
+
+  function updateScrollUI() {
+    scrollTicking = false;
+    var y = window.scrollY || 0;
+    var maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    var ratio = maxScroll > 0 ? Math.min(1, Math.max(0, y / maxScroll)) : 0;
+
+    if (header) header.classList.toggle('is-scrolled', y > 12);
+    if (progressBar) {
+      progressBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+      progressBar.classList.toggle('is-active', y > 24);
+    }
+    if (tocProgress) tocProgress.textContent = Math.round(ratio * 100) + '%';
+    if (backTopBtn) backTopBtn.classList.toggle('show', y > 360);
+    if (backTopRing) backTopRing.style.strokeDashoffset = (ringCircumference * (1 - ratio)).toFixed(2);
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!scrollTicking) {
+      scrollTicking = true;
+      window.requestAnimationFrame(updateScrollUI);
+    }
+  }, { passive: true });
+  window.addEventListener('resize', updateScrollUI, { passive: true });
+  updateScrollUI();
+
+  if (backTopBtn) {
+    backTopBtn.addEventListener('click', function () {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
@@ -149,6 +176,22 @@
     return Promise.resolve();
   }
 
+  function detectCodeLang(el) {
+    var skip = { highlight: true, plaintext: true, plain: true, text: true };
+    if (el.classList) {
+      for (var i = 0; i < el.classList.length; i++) {
+        var cls = el.classList[i];
+        if (!skip[cls]) return cls.replace(/^language-/, '');
+      }
+    }
+    var codeTag = el.querySelector('code[class*="language-"]');
+    if (codeTag) {
+      var m = codeTag.className.match(/language-([a-z0-9_+#.-]+)/i);
+      if (m && !skip[m[1].toLowerCase()]) return m[1];
+    }
+    return 'CODE';
+  }
+
   function initCopyButtons() {
     var postContent = document.querySelector('.post-content');
     if (!postContent) return;
@@ -164,7 +207,18 @@
       var wrap = document.createElement('div');
       wrap.className = 'code-wrap';
       el.parentNode.replaceChild(wrap, el);
-      wrap.appendChild(el);
+
+      var toolbar = document.createElement('div');
+      toolbar.className = 'code-toolbar';
+
+      var dots = document.createElement('span');
+      dots.className = 'code-dots';
+      dots.setAttribute('aria-hidden', 'true');
+      dots.innerHTML = '<span></span><span></span><span></span>';
+
+      var lang = document.createElement('span');
+      lang.className = 'code-lang';
+      lang.textContent = detectCodeLang(el);
 
       var btn = document.createElement('button');
       btn.type = 'button';
@@ -191,7 +245,11 @@
         });
       });
 
-      wrap.appendChild(btn);
+      toolbar.appendChild(dots);
+      toolbar.appendChild(lang);
+      toolbar.appendChild(btn);
+      wrap.appendChild(toolbar);
+      wrap.appendChild(el);
     });
   }
 

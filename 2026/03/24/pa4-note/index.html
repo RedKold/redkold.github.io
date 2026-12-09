@@ -30,7 +30,7 @@
 
   <link rel="icon" href="/img/seal.svg" type="image/svg+xml">
 <meta name="generator" content="Hexo 7.3.0"></head>
-<body>
+<body class="is-post">
 
 <div class="site-bg" aria-hidden="true"
   style="background-image:url(/img/ppp-bg.jpg);
@@ -62,20 +62,30 @@
         <a href="/categories">分类</a>
         <a href="/shuoshuo">说说</a>
       </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="切换夜间模式" title="切换夜间模式">
-        <span class="theme-icon" aria-hidden="true">☾</span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换夜间模式" title="切换夜间模式">
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
       </button>
     </div>
   </div>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 </header>
 
 <main id="main-content" class="container post-wrap">
   <article class="post">
+    
     <header class="post-header">
       <p class="post-date">2026年03月24日</p>
       <h1 class="post-title">ICS-PA日记-PA4</h1>
       <div class="post-meta">
         <span>作者：RedKold</span>
+        <span class="meta-sep">·</span>
+        <span>约 17 分钟（4,374 字）</span>
         
           <span class="meta-sep">·</span>
           <span class="card-tags">
@@ -366,12 +376,22 @@ VME 里的 map 定义在 abstract-machine 中，具体来说</p>
   </article>
 
   <aside class="toc" id="toc" aria-label="目录">
-    <h3 class="toc-title">目 录</h3>
+    <div class="toc-head">
+      <h3 class="toc-title">目 录</h3>
+      <span class="toc-progress" id="toc-progress" aria-hidden="true">0%</span>
+    </div>
     <ol class="toc-list" id="toc-list"></ol>
   </aside>
 </main>
 <footer class="site-footer">
   <div class="container">
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页</a>
+      <a href="/archives">归档</a>
+      <a href="/tags">标签</a>
+      <a href="/categories">分类</a>
+      <a href="/shuoshuo">说说</a>
+    </nav>
     <p class="footer-line">
       <span class="seal-mark small" aria-hidden="true">K</span>
       <span>© 2025–2026 RedKold</span>
@@ -383,7 +403,15 @@ VME 里的 map 定义在 abstract-machine 中，具体来说</p>
     <p class="footer-extra">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> · Theme Ink</p>
   </div>
 </footer>
-<button id="back-top" class="back-top" aria-label="回到顶部">↑</button>
+<button id="back-top" class="back-top" type="button" aria-label="回到顶部">
+  <svg class="back-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+    <circle class="back-top-track" cx="22" cy="22" r="20"/>
+    <circle class="back-top-progress" id="back-top-progress" cx="22" cy="22" r="20"/>
+  </svg>
+  <svg class="back-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
 
 <script src="/js/main.js"></script>
 

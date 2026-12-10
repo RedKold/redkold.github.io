@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>正在前往 RedKold的小站…</title>
+  <link rel="canonical" href="https://blog.redkold.xin/">
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://blog.redkold.xin/">
+  </noscript>
+  <script>
+    (function () {
+      var target = "https://blog.redkold.xin" +
+        window.location.pathname +
+        window.location.search +
+        window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f5f3ec;
+      color: #1f2e28;
+      font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #141c1a; color: #edf2ea; }
+      .card { background: #1b2522; border-color: rgba(162, 198, 177, 0.16); }
+      a { color: #9ec5ae; }
+    }
+    .card {
+      max-width: 420px;
+      padding: 32px 28px;
+      border-radius: 14px;
+      background: #fcfbf7;
+      border: 1px solid #e2e5dc;
+      text-align: center;
+      line-height: 1.75;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.25rem; }
+    p { margin: 0 0 16px; font-size: 0.95rem; opacity: 0.85; }
+    a {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: #345e51;
+      color: #f5f3ec;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>RedKold的小站已迁移</h1>
+    <p>正在为你自动跳转到新域名，若未自动跳转请点击下方链接：</p>
+    <a id="fallback-link" href="https://blog.redkold.xin/">前往 blog.redkold.xin →</a>
+  </main>
+  <script>
+    var a = document.getElementById("fallback-link");
+    if (a) a.href = "https://blog.redkold.xin" + window.location.pathname + window.location.search + window.location.hash;
+  </script>
+</body>
+</html>

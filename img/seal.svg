@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <path d="M18 4h34a8 8 0 0 1 8 8v34a14 14 0 0 1-14 14H12a8 8 0 0 1-8-8V18A14 14 0 0 1 18 4z" fill="#956650"/>
-  <path d="M19 8h31a6 6 0 0 1 6 6v31a11 11 0 0 1-11 11H14a6 6 0 0 1-6-6V19A11 11 0 0 1 19 8z" fill="none" stroke="#fff8e9" stroke-opacity=".35" stroke-width="1.5"/>
-  <text x="32" y="43" font-family="STZhongsong, Songti SC, SimSun, serif" font-size="33" fill="#fff8e9" text-anchor="middle">墨</text>
-</svg>

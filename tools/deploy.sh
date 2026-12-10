@@ -7,7 +7,7 @@ cd "$ROOT_DIR"
 REMOTE_HOST="${DEPLOY_HOST:-kasumi}"
 REMOTE_DIR="${DEPLOY_DIR:-~/apps/koldblog/}"
 BACKUP_BRANCH="${BACKUP_BRANCH:-source}"
-COMMIT_MSG="${1:-deploy: $(date '+%Y-%m-%d %H:%M')}"
+COMMIT_MSG="${*:-deploy: $(date '+%Y-%m-%d %H:%M')}"
 
 echo "==> [1/3] 构建静态站点..."
 npx hexo clean

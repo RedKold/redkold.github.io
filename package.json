@@ -5,7 +5,7 @@
   "scripts": {
     "build": "hexo clean && hexo generate",
     "clean": "hexo clean",
-    "deploy": "bash scripts/deploy.sh",
+    "deploy": "bash tools/deploy.sh",
     "deploy:server": "hexo clean && hexo generate && rsync -avz --delete public/ kasumi:~/apps/koldblog/",
     "server": "hexo clean && hexo server"
   },

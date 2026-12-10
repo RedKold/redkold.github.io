@@ -32,7 +32,7 @@ else
   echo "  源码无新增改动，直接同步远端分支。"
 fi
 
-if git push -u origin "$BACKUP_BRANCH"; then
+if GIT_SSH_COMMAND="${GIT_SSH_COMMAND:-ssh -o ConnectTimeout=15 -o ServerAliveInterval=10 -o ServerAliveCountMax=2}" git push -u origin "$BACKUP_BRANCH"; then
   echo "✓ 源码已备份到 GitHub (origin/${BACKUP_BRANCH})"
 else
   echo "⚠ 服务器已成功上线，但 GitHub 推送失败；网络恢复后可手动执行：git push origin ${BACKUP_BRANCH}"

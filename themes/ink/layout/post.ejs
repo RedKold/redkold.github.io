@@ -1,0 +1,83 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container post-wrap">
+  <article class="post">
+    <% var stats = reading_stats(page.content); %>
+    <header class="post-header">
+      <p class="post-date"><%= date(page.date, 'YYYY年MM月DD日') %></p>
+      <h1 class="post-title"><%= page.title %></h1>
+      <div class="post-meta">
+        <span>作者：<%= page.author || config.author %></span>
+        <span class="meta-sep">·</span>
+        <span>约 <%= stats.minutes %> 分钟（<%= stats.words.toLocaleString('zh-CN') %> 字）</span>
+        <% if (page.tags && page.tags.length) { %>
+          <span class="meta-sep">·</span>
+          <span class="card-tags">
+            <% page.tags.each(function(tag){ %><a class="tag" href="<%= url_for(tag.path) %>"><%= tag.name %></a><% }) %>
+          </span>
+        <% } %>
+        <% if (page.updated && page.date && new Date(page.updated).getTime() > new Date(page.date).getTime()) { %>
+          <span class="meta-sep">·</span>
+          <span>更新于 <%= date(page.updated, 'YYYY年MM月DD日') %></span>
+        <% } %>
+      </div>
+    </header>
+
+    <% if (theme.show_cover && page.cover) { %>
+      <figure class="post-cover"><img src="<%= page.cover %>" alt="<%= page.title %> 封面"></figure>
+    <% } %>
+
+    <div class="post-content typography" id="post-content">
+      <%- page.content %>
+    </div>
+
+    <% if (page.tags && page.tags.length) { %>
+    <div class="post-tags">
+      <% page.tags.each(function(tag){ %><a class="tag" href="<%= url_for(tag.path) %>"># <%= tag.name %></a><% }) %>
+    </div>
+    <% } %>
+
+    <nav class="post-nav">
+      <% if (page.prev) { %>
+        <a class="post-nav-item prev" href="<%= url_for(page.prev.path) %>"><span>← 上一篇</span><b><%= page.prev.title %></b></a>
+      <% } %>
+      <% if (page.next) { %>
+        <a class="post-nav-item next" href="<%= url_for(page.next.path) %>"><span>下一篇 →</span><b><%= page.next.title %></b></a>
+      <% } %>
+    </nav>
+
+    <% if (theme.giscus && theme.giscus.enable && theme.giscus.repo && theme.giscus.repo_id) { %>
+    <section class="post-comments" id="comments">
+      <h2 class="post-comments-title">评 论</h2>
+      <div class="giscus" id="giscus-wrap"
+        data-light="<%= theme.giscus.light_theme || 'light' %>"
+        data-dark="<%= theme.giscus.dark_theme || 'dark' %>">
+        <script src="https://giscus.app/client.js"
+          data-repo="<%= theme.giscus.repo %>"
+          data-repo-id="<%= theme.giscus.repo_id %>"
+          <% if (theme.giscus.category_id) { %>data-category-id="<%= theme.giscus.category_id %>"<% } %>
+          data-mapping="<%= theme.giscus.mapping || 'pathname' %>"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="<%= theme.giscus.light_theme || 'light' %>"
+          data-lang="<%= theme.giscus.lang || 'zh-CN' %>"
+          crossorigin="anonymous"
+          async></script>
+      </div>
+    </section>
+    <% } %>
+  </article>
+
+  <aside class="toc" id="toc" aria-label="目录">
+    <div class="toc-head">
+      <h3 class="toc-title">目 录</h3>
+      <span class="toc-progress" id="toc-progress" aria-hidden="true">0%</span>
+    </div>
+    <ol class="toc-list" id="toc-list"></ol>
+  </aside>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container">
+  <section class="hero hero-small">
+    <p class="section-kicker">CATEGORIES</p>
+    <h1 class="hero-title">分类</h1>
+    <p class="hero-subtitle">共 <%= site.categories.length %> 个分类</p>
+  </section>
+  <section class="taxonomy-list">
+    <% if (site.categories.length) { %>
+      <% site.categories.toArray().sort(function(a, b){ return b.length - a.length || a.name.localeCompare(b.name, 'zh-CN'); }).forEach(function(cat){ %>
+        <a class="taxonomy-item" href="<%= url_for(cat.path) %>">
+          <span class="taxonomy-name"><%= cat.name %></span>
+          <span class="taxonomy-count"><%= cat.length %></span>
+        </a>
+      <% }) %>
+    <% } else { %>
+      <p class="taxonomy-empty">暂无分类，文章暂以标签归档。</p>
+    <% } %>
+  </section>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

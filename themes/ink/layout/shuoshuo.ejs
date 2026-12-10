@@ -1,0 +1,29 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container">
+  <section class="hero hero-small">
+    <p class="section-kicker">MOMENTS</p>
+    <h1 class="hero-title">说说</h1>
+    <% if (page.description) { %><p class="hero-subtitle"><%= page.description %></p><% } %>
+  </section>
+  <% if (page.content) { %><div class="shuoshuo-intro typography"><%- page.content %></div><% } %>
+  <section class="shuoshuo-list">
+    <% var items = (site.data.shuoshuo || []).concat(shuoshuo_md()); %>
+    <% items.sort(function(a, b){ return new Date(b.date) - new Date(a.date); }); %>
+    <% items.forEach(function(item){ %>
+      <article class="shuoshuo-item">
+        <header class="shuoshuo-head">
+          <% if (theme.author && theme.author.avatar) { %>
+            <img class="shuoshuo-avatar" src="<%= theme.author.avatar %>" alt="<%= theme.author.name || config.author %>" loading="lazy">
+          <% } %>
+          <span class="shuoshuo-author"><%= (theme.author && theme.author.name) || config.author %></span>
+          <time class="shuoshuo-date"><%= date(item.date, 'YYYY年MM月DD日 HH:mm') %></time>
+        </header>
+        <div class="shuoshuo-content typography"><%- md(item.content) %></div>
+      </article>
+    <% }) %>
+  </section>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

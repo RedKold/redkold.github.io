@@ -1,0 +1,20 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container">
+  <section class="hero hero-small">
+    <p class="section-kicker">TAGS</p>
+    <h1 class="hero-title">标签</h1>
+    <p class="hero-subtitle">共 <%= site.tags.length %> 个标签</p>
+  </section>
+  <section class="taxonomy-list">
+    <% site.tags.toArray().sort(function(a, b){ return b.length - a.length || a.name.localeCompare(b.name, 'zh-CN'); }).forEach(function(tag){ %>
+      <a class="taxonomy-item" href="<%= url_for(tag.path) %>">
+        <span class="taxonomy-name"><%= tag.name %></span>
+        <span class="taxonomy-count"><%= tag.length %></span>
+      </a>
+    <% }) %>
+  </section>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

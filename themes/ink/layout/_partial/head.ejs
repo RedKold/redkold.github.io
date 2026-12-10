@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="<%= config.language || 'zh-CN' %>">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var d = 'light';
+      try {
+        var t = localStorage.getItem('ink-theme');
+        var q = new URLSearchParams(location.search).get('theme');
+        if (q === 'dark' || q === 'light') d = q;
+        else if (t === 'dark' || t === 'light') d = t;
+        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) d = 'dark';
+      } catch (e) { d = 'light'; }
+      document.documentElement.setAttribute('data-theme', d);
+    })();
+  </script>
+  <title><%= page.title ? (page.title + ' · ' + config.title) : config.title %></title>
+  <meta name="description" content="<%= page.description || config.description || config.subtitle %>">
+  <%- css('css/katex.min.css') %>
+  <%- css('css/style.css') %>
+  <%- css('css/serenity.css') %>
+  <link rel="icon" href="<%= url_for('img/seal.svg') %>" type="image/svg+xml">
+</head>
+<body class="<%= is_home() ? 'is-home' : (is_post() ? 'is-post' : 'is-page') %>">
+<% if (theme.background && theme.background.enable && theme.background.url) { %>
+<div class="site-bg" aria-hidden="true"
+  style="background-image:url(<%= url_for(theme.background.url) %>);
+    --bg-blur:<%= theme.background.blur || '12px' %>;
+    --bg-opacity:<%= theme.background.opacity || '0.16' %>;
+    --bg-saturate:<%= theme.background.saturate || '0.55' %>;
+    --bg-dark-opacity:<%= theme.background.dark_opacity || '0.55' %>;"></div>
+<% if (theme.background.twinkle !== false) { %><div class="site-stars" aria-hidden="true"></div><% } %>
+<div class="site-glow" aria-hidden="true"></div>
+<% } %>

@@ -1,0 +1,31 @@
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="<%= url_for('/') %>">首页</a>
+      <a href="<%= url_for('/archives') %>">归档</a>
+      <a href="<%= url_for('/tags') %>">标签</a>
+      <a href="<%= url_for('/categories') %>">分类</a>
+      <a href="<%= url_for('/shuoshuo') %>">说说</a>
+    </nav>
+    <p class="footer-line">
+      <span class="seal-mark small" aria-hidden="true">K</span>
+      <span>© <%= theme.footer.since ? theme.footer.since + '–' : '' %><%= date(new Date(), 'YYYY') %> <%= config.author %></span>
+      <% if (theme.footer.text) { %>
+        <span class="footer-dot">·</span>
+        <span><%= theme.footer.text %></span>
+      <% } %>
+    </p>
+    <p class="footer-extra">Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> · Theme Ink</p>
+  </div>
+</footer>
+<button id="back-top" class="back-top" type="button" aria-label="回到顶部">
+  <svg class="back-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+    <circle class="back-top-track" cx="22" cy="22" r="20"/>
+    <circle class="back-top-progress" id="back-top-progress" cx="22" cy="22" r="20"/>
+  </svg>
+  <svg class="back-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<script src="<%= url_for('js/main.js') %>"></script>

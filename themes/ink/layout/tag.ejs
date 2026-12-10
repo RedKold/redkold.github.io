@@ -1,0 +1,16 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container">
+  <section class="hero hero-small">
+    <p class="section-kicker">TAG</p>
+    <h1 class="hero-title"><%= page.tag ? page.tag.name : page.title %></h1>
+    <p class="hero-subtitle">共 <%= page.posts.length %> 篇文章</p>
+  </section>
+  <section class="post-list">
+    <%- partial('_partial/cards', { posts: page.posts }) %>
+  </section>
+  <%- partial('_partial/pagination') %>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

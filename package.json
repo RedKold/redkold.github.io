@@ -1,0 +1,36 @@
+{
+  "name": "hexo-site",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hexo clean && hexo generate",
+    "clean": "hexo clean",
+    "deploy": "bash scripts/deploy.sh",
+    "deploy:server": "hexo clean && hexo generate && rsync -avz --delete public/ kasumi:~/apps/koldblog/",
+    "server": "hexo clean && hexo server"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "dependencies": {
+    "hexo": "^7.3.0",
+    "hexo-deployer-git": "^4.0.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-markdown-it": "^7.1.1",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-tag-admonition": "^1.2.0",
+    "hexo-theme-butterfly": "^5.4.1",
+    "hexo-theme-landscape": "^1.0.0",
+    "katex": "^0.18.5",
+    "markdown-it-admon": "^1.0.1",
+    "markdown-it-anchor": "^9.2.0",
+    "markdown-it-container": "^4.0.0",
+    "markdown-it-github-alerts": "^1.0.0",
+    "markdown-it-katex": "^2.0.3"
+  }
+}

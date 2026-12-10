@@ -1,0 +1,21 @@
+<% if (page.type === 'tags') { %>
+  <%- partial('tags') %>
+<% } else if (page.type === 'categories') { %>
+  <%- partial('categories') %>
+<% } else if (page.type === 'shuoshuo') { %>
+  <%- partial('shuoshuo') %>
+<% } else { %>
+  <%- partial('_partial/head') %>
+  <%- partial('_partial/header') %>
+  <main id="main-content" class="container">
+    <article class="post">
+      <header class="post-header">
+        <h1 class="post-title"><%= page.title %></h1>
+      </header>
+      <div class="post-content typography"><%- page.content %></div>
+    </article>
+  </main>
+  <%- partial('_partial/footer') %>
+    </body>
+  </html>
+<% } %>

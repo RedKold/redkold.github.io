@@ -1,0 +1,35 @@
+<%- partial('_partial/head') %>
+<%- partial('_partial/header') %>
+<main id="main-content" class="container">
+  <section class="hero hero-small">
+    <p class="section-kicker">ARCHIVES</p>
+    <h1 class="hero-title"><%= page.year ? (page.year + (page.month ? '年' + page.month + '月' : '年')) : '归档' %></h1>
+    <p class="hero-subtitle">共 <%= (page.year || page.month) ? page.posts.length : site.posts.length %> 篇文章</p>
+  </section>
+  <section class="archive">
+    <% var groups = {}; %>
+    <% page.posts.each(function(post){ var y = post.date.year(); (groups[y] = groups[y] || []).push(post); }); %>
+    <% Object.keys(groups).sort().reverse().forEach(function(year){ %>
+      <div class="archive-year">
+        <h2 class="archive-year-title"><span class="year-num"><%= year %></span><span class="year-count"><%= groups[year].length %> 篇</span></h2>
+        <ul class="archive-list">
+          <% groups[year].forEach(function(post){ %>
+            <li class="archive-item">
+              <time class="archive-date" datetime="<%= date(post.date, 'YYYY-MM-DD') %>"><%= date(post.date, 'MM月DD日') %></time>
+              <a class="archive-link" href="<%= url_for(post.path) %>"><%= post.title %></a>
+              <% if (post.tags && post.tags.length) { %>
+                <span class="archive-tags">
+                  <% post.tags.each(function(tag){ %><a class="tag" href="<%= url_for(tag.path) %>"><%= tag.name %></a><% }) %>
+                </span>
+              <% } %>
+            </li>
+          <% }) %>
+        </ul>
+      </div>
+    <% }) %>
+  </section>
+  <%- partial('_partial/pagination') %>
+</main>
+<%- partial('_partial/footer') %>
+</body>
+</html>

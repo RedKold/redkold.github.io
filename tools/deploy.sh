@@ -32,7 +32,21 @@ else
   echo "  源码无新增改动，直接同步远端分支。"
 fi
 
-if GIT_SSH_COMMAND="${GIT_SSH_COMMAND:-ssh -o ConnectTimeout=15 -o ServerAliveInterval=10 -o ServerAliveCountMax=2}" git push -u origin "$BACKUP_BRANCH"; then
+push_github() {
+  if [ -n "${GIT_SSH_COMMAND:-}" ]; then
+    git push -u origin "$BACKUP_BRANCH"
+    return $?
+  fi
+  if GIT_SSH_COMMAND="ssh -o ConnectTimeout=8 -o ServerAliveInterval=10 -o ServerAliveCountMax=2" \
+      git push -u origin "$BACKUP_BRANCH"; then
+    return 0
+  fi
+  echo "  GitHub 22 端口连接超时，自动改用 ssh.github.com:443 重试..."
+  GIT_SSH_COMMAND="ssh -o ConnectTimeout=15 -o HostName=ssh.github.com -p 443" \
+    git push -u origin "$BACKUP_BRANCH"
+}
+
+if push_github; then
   echo "✓ 源码已备份到 GitHub (origin/${BACKUP_BRANCH})"
 else
   echo "⚠ 服务器已成功上线，但 GitHub 推送失败；网络恢复后可手动执行：git push origin ${BACKUP_BRANCH}"
